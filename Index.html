@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>کریستیانو رونالدو</title>
+       <link rel="stylesheet" href="node_modules/vazirmatn/misc/Farsi-Digits/Vazirmatn-FD-font-face.css">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            font-family: Vazirmatn FD NL;
+        }
+
+        body {
+            margin: 0;
+            background-color: white;
+            font-family: "Vazirmatn", sans-serif;
+            color: #222;
+        }
+
+
+        header {
+            text-align: center;
+            padding: 25px 20px 15px;
+        }
+
+        header h1 {
+            color: #102a43;
+            font-size: 36px;
+            margin: 0 0 5px;
+        }
+
+        header p {
+            font-size: 20px;
+            margin: 0;
+        }
+
+        .line {
+            width: 94%;
+            height: 1px;
+            background-color: #aaa;
+            margin: 15px auto 25px;
+        }
+
+
+        main {
+            width: 94%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section {
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+            padding: 10px 25px;
+        }
+
+
+        .about {
+            background-color: #f3faf7;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .about-text {
+            flex: 1;
+            line-height: 2.2;
+            font-size: 17px;
+        }
+
+        .about-text h2 {
+            color: #16834d;
+            text-align: center;
+            font-size: 22px;
+        }
+
+        .about-image {
+            flex: 1;
+
+        }
+
+        .about-image img {
+            width: 100%;
+            object-fit: cover;
+        }
+
+
+        .achievements {
+            background-color: #f1f5ff;
+        }
+
+        .achievements h2,
+        .facts h2,
+        .gallery h2,
+        .links h2 {
+            text-align: center;
+            margin-top: 5px;
+        }
+
+        .achievements h2 {
+            color: #1661a8;
+        }
+
+        .achievement-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .trophy {
+            flex: 1;
+            text-align: center;
+        }
+
+        .trophy img {
+            width: 50%;
+            object-fit: contain;
+        }
+
+        .achievement-list {
+            flex: 2;
+        }
+
+        .achievement-list ul {
+            line-height: 2.4;
+            font-size: 17px;
+        }
+
+
+        .facts {
+            background-color: #fff9e9;
+        }
+
+        .facts h2 {
+            color: #a47718;
+        }
+
+        .facts-content {
+               display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .facts-list {
+            flex: 2;
+        }
+
+        .facts-list ol {
+            line-height: 2.5;
+            font-size: 17px;
+        }
+
+        .lamp {
+            flex: 1;
+            text-align: right;
+        }
+
+        .lamp img {
+            width: 50%;
+            object-fit: contain;
+        }
+
+
+        .gallery {
+            background-color: #faf8ff;
+        }
+
+        .gallery h2 {
+            color: #7540a3;
+        }
+
+        .images {
+            display: flex;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .images img {
+            width:100%;
+            object-fit: cover;
+        }
+
+
+        .links {
+            background-color: #fcf5ff;
+        }
+
+        .link-item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin: 15px;
+            font-size: 17px;
+        }
+
+        .link-item a {
+            color: #1769aa;
+            text-decoration: none;
+        }
+
+        .link-item a:hover {
+            text-decoration: underline;
+        }
+
+
+        footer {
+            width: 94%;
+            max-width: 1100px;
+            margin: 25px auto;
+            border-top: 1px solid #aaa;
+            text-align: center;
+            padding: 15px;
+        }
+
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            header p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            .about-content,
+            .achievement-content,
+            .facts-content {
+                flex-direction: column;
+            }
+            .about-content{
+                display: flex;
+                flex-direction: column;
+            }
+            .about-image{
+                width: 100%;
+                order: 0;
+            }
+            .about-text{
+                width: 100%;
+            }
+            .about-image,
+            .about-text,
+            .achievement-list,
+            .trophy,
+            .facts-list,
+            .lamp {
+                width: 100%;
+            }
+
+            .about-image img {
+                height: 280px;
+            }
+
+            .images {
+                flex-direction: column;
+                align-items:center;
+            }
+
+            .images img {
+                width: 90%;
+                height: 220px;
+            }
+
+            .achievement-content {
+                gap: 10px;
+            }
+
+            .facts-content {
+                gap: 10px;
+            }
+
+            .link-item {
+                font-size: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>کریستیانو رونالدو</h1>
+
+        <p>فوق ستاره فوتبال جهان</p>
+
+        <div class="line"></div>
+
+    </header>
+
+
+    <main>
+
+        <section class="about">
+
+            <div class="about-content">
+
+                <article class="about-text">
+
+                    <h2>درباره کریستیانو رونالدو</h2>
+
+                    <p>
+                        کریستیانو رونالدو دوس سانتوس آویرو، فوتبالیست حرفه‌ای اهل پرتغال است.
+                        او یکی از بهترین و موفق‌ترین بازیکنان تاریخ فوتبال به شمار می‌رود.
+                    </p>
+
+                    <p>
+                        رونالدو در ۵ فوریه ۱۹۸۵ در شهر فونچال کشور پرتغال به دنیا آمد.
+                        او با تلاش، پشتکار و تمرین سخت توانست به بالاترین سطح فوتبال جهان برسد
+                        و افتخارات زیادی کسب کند.
+                    </p>
+
+                </article>
+
+
+                <figure class="about-image">
+                
+
+                    <img src="https://placehold.co/200x200"
+                         alt="کریستیانو رونالدو">
+                
+               
+                </figure>
+            </div>
+
+        </section>
+
+
+        <section class="achievements">
+
+            <h2>افتخارات و دستاوردها</h2>
+
+            <div class="achievement-content">
+
+                <figure class="trophy">
+
+                   <img src="https://placehold.co/200x200"
+                         alt="جام">
+
+                </figure>
+
+                <article class="achievement-list">
+
+                    <ul>
+
+                        <li>۵ بار برنده توپ طلای اروپا (Ballon d'Or)</li>
+
+                        <li>۵ بار قهرمان لیگ قهرمانان اروپا</li>
+
+                        <li>قهرمان جام ملت‌های اروپا ۲۰۱۶ با پرتغال</li>
+
+                        <li>قهرمان لیگ ملت‌های اروپا ۲۰۱۹ با پرتغال</li>
+
+                        <li>بهترین گلزن تاریخ لیگ قهرمانان اروپا</li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="facts">
+
+            <h2>حقایق جالب</h2>
+
+            <div class="facts-content">
+
+                <article class="facts-list">
+
+                    <ol>
+
+                        <li>
+                            رونالدو فعالیت حرفه‌ای خود را از باشگاه اسپورتینگ لیسبون آغاز کرد.
+                        </li>
+
+                        <li>
+                            او به دلیل نظم، تمرین سخت و رژیم غذایی خاص به آمادگی جسمانی بالایی دست یافته است.
+                        </li>
+
+                        <li>
+                            رونالدو اولین بازیکنی است که در ۵ جام جهانی مختلف گل زده است.
+                        </li>
+
+                    </ol>
+
+                </article>
+
+
+                <figure class="lamp">
+
+                    <img src="https://placehold.co/200x200"
+                         alt="لامپ">
+
+                
+                </figure>
+            </div>
+
+        </section>
+
+
+        <section class="gallery">
+
+            <h2>تصاویر</h2>
+
+            <figure class="images">
+
+               <img src="https://placehold.co/200x200"
+                     alt="رونالدو">
+
+               <img src="https://placehold.co/200x200"
+                     alt="رونالدو با لباس پرتغال">
+
+             <img src="https://placehold.co/200x200"
+                     alt="رونالدو با لباس یوونتوس">
+
+                <img src="https://placehold.co/200x200"
+                     alt="رونالدو با جام">
+
+            
+            </figure>
+        </section>
+
+
+        <section class="links">
+
+            <h2>لینک های بیشتر</h2>
+
+            <div class="link-item">
+
+                <span>صفحه کریستیانو رونالدو در ویکی‌پدیا</span>
+
+                <a href="https://fa.wikipedia.org/wiki/%DA%A9%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C%D8%A7%D9%86%D9%88_%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88"
+                   target="_blank">
+                    کلیک کنید
+                </a>
+
+            </div>
+
+
+            <div class="link-item">
+
+                <span>صفحه کریستیانو رونالدو در ویکی‌پدیا انگلیسی</span>
+
+                <a href="https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+                   target="_blank">
+                    کلیک کنید
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+ 
+    <footer>
+
+        تمامی حقوق محفوظ است.
+
+    </footer>
+
+</body>
+</html>
